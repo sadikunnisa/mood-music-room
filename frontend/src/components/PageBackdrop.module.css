@@ -1,0 +1,40 @@
+/* PageBackdrop — one element, all layers painted via its own `background`.
+   No fixed/absolute overlay layers, so no z-index stacking problems. */
+
+.base {
+  min-height: 100vh;
+  width: 100%;
+  position: relative;
+}
+
+/* The page's own outer container must not paint an opaque colour over the backdrop. */
+.base > :first-child {
+  background: transparent;
+}
+
+/* ───────── Insights: mood-coloured equalizer skyline + mood-tinted sun glow ───────── */
+.insights {
+  --tint: 232, 166, 0; /* default sunny gold; changes with detected mood */
+  background:
+    url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22360%22 height=%22210%22 viewBox=%220 0 360 210%22%3E%3Crect x=%223%22 y=%22140%22 width=%2218%22 height=%2290%22 rx=%229%22 fill=%22%23e8a600%22/%3E%3Crect x=%2227%22 y=%2290%22 width=%2218%22 height=%22140%22 rx=%229%22 fill=%22%230fa591%22/%3E%3Crect x=%2251%22 y=%22120%22 width=%2218%22 height=%22110%22 rx=%229%22 fill=%22%23e85a2c%22/%3E%3Crect x=%2275%22 y=%2250%22 width=%2218%22 height=%22180%22 rx=%229%22 fill=%22%233562e0%22/%3E%3Crect x=%2299%22 y=%22100%22 width=%2218%22 height=%22130%22 rx=%229%22 fill=%22%239333e6%22/%3E%3Crect x=%22123%22 y=%2220%22 width=%2218%22 height=%22210%22 rx=%229%22 fill=%22%23e8a600%22/%3E%3Crect x=%22147%22 y=%22110%22 width=%2218%22 height=%22120%22 rx=%229%22 fill=%22%230fa591%22/%3E%3Crect x=%22171%22 y=%2270%22 width=%2218%22 height=%22160%22 rx=%229%22 fill=%22%23e85a2c%22/%3E%3Crect x=%22195%22 y=%22130%22 width=%2218%22 height=%22100%22 rx=%229%22 fill=%22%233562e0%22/%3E%3Crect x=%22219%22 y=%2240%22 width=%2218%22 height=%22190%22 rx=%229%22 fill=%22%239333e6%22/%3E%3Crect x=%22243%22 y=%2290%22 width=%2218%22 height=%22140%22 rx=%229%22 fill=%22%23e8a600%22/%3E%3Crect x=%22267%22 y=%22150%22 width=%2218%22 height=%2280%22 rx=%229%22 fill=%22%230fa591%22/%3E%3Crect x=%22291%22 y=%2260%22 width=%2218%22 height=%22170%22 rx=%229%22 fill=%22%23e85a2c%22/%3E%3Crect x=%22315%22 y=%22110%22 width=%2218%22 height=%22120%22 rx=%229%22 fill=%22%233562e0%22/%3E%3Crect x=%22339%22 y=%2280%22 width=%2218%22 height=%22150%22 rx=%229%22 fill=%22%239333e6%22/%3E%3C/svg%3E") repeat-x left bottom / 360px 210px,
+    radial-gradient(circle, rgba(33, 29, 46, 0.06) 1.2px, transparent 1.7px) 0 0 / 26px 26px,
+    radial-gradient(560px 560px at 8% 4%, rgba(var(--tint), 0.30), transparent 66%),
+    radial-gradient(700px 520px at 100% 0%, rgba(147, 51, 230, 0.12), transparent 66%),
+    linear-gradient(180deg, #f7f4ff 0%, #fafafa 65%);
+  background-color: #fafafa;
+}
+.insights[data-mood="happy"]   { --tint: 232, 166, 0; }
+.insights[data-mood="calm"]    { --tint: 15, 165, 145; }
+.insights[data-mood="anxious"] { --tint: 232, 90, 44; }
+.insights[data-mood="sad"]     { --tint: 53, 98, 224; }
+.insights[data-mood="energetic"] { --tint: 216, 90, 48; }
+
+/* ───────── Profile: bold cover banner — vinyl, Telugu/Hindi letters, sound-wave edge ───────── */
+.profile {
+  background:
+    url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22160%22 height=%2240%22 viewBox=%220 0 160 40%22 preserveAspectRatio=%22none%22%3E%0A%3Cpath d=%22M0 40 V22 Q40 -2 80 22 T160 22 V40 Z%22 fill=%22%23f7f5fb%22/%3E%3C/svg%3E") repeat-x 0 360px / 160px 40px,
+    url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22460%22 height=%22400%22 viewBox=%220 0 460 400%22%3E%0A%3Cg font-family=%22Nirmala UI%2C Noto Sans Telugu%2C Noto Sans Devanagari%2C sans-serif%22 font-weight=%22700%22 fill=%22%23ffffff%22%3E%0A%3Ctext x=%2226%22 y=%22300%22 font-size=%22210%22 fill-opacity=%220.13%22%3E%E0%B0%85%3C/text%3E%0A%3Ctext x=%22190%22 y=%22392%22 font-size=%22170%22 fill-opacity=%220.10%22%3E%E0%A4%85%3C/text%3E%0A%3C/g%3E%0A%3Ccircle cx=%2260%22 cy=%22130%22 r=%2216%22 fill=%22%23ffd43b%22/%3E%0A%3Ccircle cx=%22372%22 cy=%22196%22 r=%2210%22 fill=%22%230fa591%22/%3E%0A%3Ccircle cx=%22330%22 cy=%2270%22 r=%227%22 fill=%22%23ffffff%22 fill-opacity=%220.5%22/%3E%0A%3C/svg%3E") no-repeat left top / 460px 400px,
+    url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22560%22 height=%22400%22 viewBox=%220 0 560 400%22%3E%0A%3Ccircle cx=%22380%22 cy=%22170%22 r=%22190%22 fill=%22%234515d6%22/%3E%0A%3Ccircle cx=%22380%22 cy=%22170%22 r=%22150%22 fill=%22none%22 stroke=%22%23ffffff%22 stroke-opacity=%220.14%22 stroke-width=%222%22/%3E%0A%3Ccircle cx=%22380%22 cy=%22170%22 r=%22120%22 fill=%22none%22 stroke=%22%23ffffff%22 stroke-opacity=%220.12%22 stroke-width=%222%22/%3E%0A%3Ccircle cx=%22380%22 cy=%22170%22 r=%2292%22 fill=%22none%22 stroke=%22%23ffffff%22 stroke-opacity=%220.10%22 stroke-width=%222%22/%3E%0A%3Ccircle cx=%22380%22 cy=%22170%22 r=%2256%22 fill=%22%23ff6a3d%22/%3E%0A%3Ccircle cx=%22380%22 cy=%22170%22 r=%229%22 fill=%22%234515d6%22/%3E%0A%3Cpath d=%22M300 80 A 120 120 0 0 1 420 52%22 fill=%22none%22 stroke=%22%23ffffff%22 stroke-opacity=%220.22%22 stroke-width=%225%22 stroke-linecap=%22round%22/%3E%0A%3Ccircle cx=%2290%22 cy=%22300%22 r=%2226%22 fill=%22%230fa591%22/%3E%0A%3Ccircle cx=%22520%22 cy=%22360%22 r=%2214%22 fill=%22%23ffd43b%22/%3E%0A%3Ctext x=%2240%22 y=%22120%22 font-size=%2264%22 font-weight=%22700%22 fill=%22%23ffffff%22 fill-opacity=%220.22%22 font-family=%22sans-serif%22%3E%26%239835%3B%3C/text%3E%0A%3C/svg%3E") no-repeat right top / 560px 400px,
+    linear-gradient(180deg, #5b2eff 0 400px, #f7f5fb 400px);
+  background-color: #f7f5fb;
+}

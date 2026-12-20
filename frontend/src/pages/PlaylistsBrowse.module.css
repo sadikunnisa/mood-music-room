@@ -1,0 +1,71 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap');
+
+/* The page paints its own background (no overlay layers → no z-index problems).
+   --tint / --mood are set from the selected mood in PlaylistsPage.jsx. */
+.page {
+  min-height: 100vh;
+  padding: 64px 32px 100px;
+  font-family: 'Inter', sans-serif;
+  color: #17151f;
+  background:
+    url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22120%22 height=%22170%22 viewBox=%220 0 120 170%22%3E%3Cg fill=%22none%22 stroke=%22%23c9962b%22 stroke-opacity=%220.55%22 stroke-width=%227%22 stroke-linejoin=%22round%22%3E%3Cpath d=%22M20 150 V40 L100 22 V132%22/%3E%3C/g%3E%3Cg fill=%22%23c9962b%22 fill-opacity=%220.55%22%3E%3Ccircle cx=%2216%22 cy=%22150%22 r=%2214%22/%3E%3Ccircle cx=%2296%22 cy=%22132%22 r=%2214%22/%3E%3C/g%3E%3C/svg%3E") no-repeat 24% 96% / 110px 156px,
+    url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22120%22 height=%22170%22 viewBox=%220 0 120 170%22%3E%3Cg fill=%22none%22 stroke=%22%235b6bb0%22 stroke-opacity=%220.45%22 stroke-width=%227%22 stroke-linejoin=%22round%22%3E%3Cpath d=%22M20 150 V40 L100 22 V132%22/%3E%3C/g%3E%3Cg fill=%22%235b6bb0%22 fill-opacity=%220.45%22%3E%3Ccircle cx=%2216%22 cy=%22150%22 r=%2214%22/%3E%3Ccircle cx=%2296%22 cy=%22132%22 r=%2214%22/%3E%3C/g%3E%3C/svg%3E") no-repeat 3% 82% / 100px 142px,
+    radial-gradient(circle 7px at 80% 52%, rgba(var(--tint), 0.55) 0 6px, transparent 7px),
+    radial-gradient(circle 54px at 80% 52%, rgba(var(--tint), 0.28) 0 53px, transparent 54px),
+    radial-gradient(circle 350px at 80% 52%, transparent 0, transparent 63px, rgba(var(--tint), 0.200) 63px, rgba(var(--tint), 0.200) 64px, transparent 64px, transparent 85px, rgba(var(--tint), 0.189) 85px, rgba(var(--tint), 0.189) 86px, transparent 86px, transparent 107px, rgba(var(--tint), 0.178) 107px, rgba(var(--tint), 0.178) 108px, transparent 108px, transparent 129px, rgba(var(--tint), 0.167) 129px, rgba(var(--tint), 0.167) 130px, transparent 130px, transparent 151px, rgba(var(--tint), 0.156) 151px, rgba(var(--tint), 0.156) 152px, transparent 152px, transparent 173px, rgba(var(--tint), 0.145) 173px, rgba(var(--tint), 0.145) 174px, transparent 174px, transparent 195px, rgba(var(--tint), 0.134) 195px, rgba(var(--tint), 0.134) 196px, transparent 196px, transparent 217px, rgba(var(--tint), 0.123) 217px, rgba(var(--tint), 0.123) 218px, transparent 218px, transparent 239px, rgba(var(--tint), 0.112) 239px, rgba(var(--tint), 0.112) 240px, transparent 240px, transparent 261px, rgba(var(--tint), 0.101) 261px, rgba(var(--tint), 0.101) 262px, transparent 262px, transparent 283px, rgba(var(--tint), 0.090) 283px, rgba(var(--tint), 0.090) 284px, transparent 284px, transparent 305px, rgba(var(--tint), 0.079) 305px, rgba(var(--tint), 0.079) 306px, transparent 306px, transparent 327px, rgba(var(--tint), 0.068) 327px, rgba(var(--tint), 0.068) 328px, transparent 328px, transparent 350px),
+    radial-gradient(700px 500px at 8% 0%, rgba(255, 255, 255, 0.7), transparent 70%),
+    linear-gradient(160deg, #fff7ec 0%, rgba(var(--tint), 0.24) 100%);
+  background-color: #fff7ec;
+  transition: background-color 0.4s;
+}
+
+.main { max-width: 800px; margin: 0 auto; width: 100%; }
+
+.heading {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 2rem;
+  font-weight: 700;
+  margin: 0;
+}
+.sub { margin: 8px 0 22px; font-size: 0.95rem; color: #6b6779; }
+
+.moodRow, .langRow { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 14px; }
+.langRow { margin-bottom: 22px; }
+
+.moodChip {
+  display: inline-flex; align-items: center; gap: 8px;
+  padding: 10px 18px;
+  border-radius: 999px;
+  border: 1px solid rgba(23, 21, 31, 0.12);
+  background: rgba(255, 255, 255, 0.55);
+  font-family: inherit; font-size: 0.95rem; font-weight: 500; color: #3a364a;
+  cursor: pointer;
+  transition: background 0.15s, border-color 0.15s, transform 0.1s;
+}
+.moodChip:hover { background: rgba(255, 255, 255, 0.9); }
+.moodChip:active { transform: scale(0.97); }
+.moodChipActive, .moodChipActive:hover {
+  background: color-mix(in srgb, var(--chip) 18%, #ffffff);
+  border-color: var(--chip);
+  color: #17151f;
+  font-weight: 600;
+}
+.moodEmoji { font-size: 1rem; line-height: 1; }
+
+.langChip {
+  padding: 8px 22px;
+  border-radius: 999px;
+  border: none;
+  background: rgba(91, 46, 255, 0.10);
+  font-family: inherit; font-size: 0.95rem; font-weight: 600; color: #17151f;
+  cursor: pointer;
+  transition: background 0.15s, transform 0.1s;
+}
+.langChip:hover { background: rgba(91, 46, 255, 0.18); }
+.langChip:active { transform: scale(0.97); }
+.langChipActive, .langChipActive:hover { background: var(--mood); color: #17151f; }
+
+@media (max-width: 520px) {
+  .page { padding: 40px 16px 80px; }
+  .heading { font-size: 1.6rem; }
+}

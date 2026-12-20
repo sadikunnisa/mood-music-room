@@ -1,0 +1,262 @@
+.page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-attachment: fixed;
+}
+
+/* Journal — bold lavender wash + visible ink-wash strokes (free-flowing thought) */
+.pageJournal {
+  background-color: #ece1fb;
+  background-image:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1400 900'%3E%3Cpath d='M-80,160 C220,60 460,240 720,140 C920,60 1100,180 1480,120' stroke='%237c1fd1' stroke-width='14' fill='none' opacity='0.16' stroke-linecap='round'/%3E%3Cpath d='M-80,380 C240,280 500,460 760,360 C960,280 1140,400 1480,340' stroke='%236a1ab8' stroke-width='10' fill='none' opacity='0.13' stroke-linecap='round'/%3E%3Cpath d='M-80,620 C260,510 520,690 780,580 C980,500 1160,610 1480,560' stroke='%233562e0' stroke-width='8' fill='none' opacity='0.11' stroke-linecap='round'/%3E%3C/svg%3E"),
+    radial-gradient(65% 55% at 88% 4%, rgba(124, 31, 209, 0.18), transparent 65%),
+    radial-gradient(55% 50% at 4% 96%, rgba(53, 98, 224, 0.14), transparent 65%),
+    linear-gradient(160deg, #f1e6fc 0%, #e6d5fa 45%, #dcc9f6 100%);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: fixed;
+}
+
+/* Insights — mood radar chart: geometric spider-diagram, structurally distinct from Journal's curves */
+.pageInsights {
+  background-color: #d9f3ec;
+  background-image:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1400 900'%3E%3Cpolygon points='1050,80 1259,232 1179,478 921,478 841,232' fill='none' stroke='%23046657' stroke-width='2' opacity='0.20'/%3E%3Cpolygon points='1050,155 1188,255 1135,417 965,417 912,255' fill='none' stroke='%23046657' stroke-width='1.5' opacity='0.15'/%3E%3Cpolygon points='1050,227 1119,278 1093,359 1007,359 981,278' fill='none' stroke='%23046657' stroke-width='1.5' opacity='0.12'/%3E%3Cline x1='1050' y1='300' x2='1050' y2='80' stroke='%23046657' stroke-width='1.5' opacity='0.16'/%3E%3Cline x1='1050' y1='300' x2='1259' y2='232' stroke='%23046657' stroke-width='1.5' opacity='0.16'/%3E%3Cline x1='1050' y1='300' x2='1179' y2='478' stroke='%23046657' stroke-width='1.5' opacity='0.16'/%3E%3Cline x1='1050' y1='300' x2='921' y2='478' stroke='%23046657' stroke-width='1.5' opacity='0.16'/%3E%3Cline x1='1050' y1='300' x2='841' y2='232' stroke='%23046657' stroke-width='1.5' opacity='0.16'/%3E%3Cpolygon points='1050,120 1155,266 1168,462 997,373 917,257' fill='%237c1fd1' fill-opacity='0.12' stroke='%237c1fd1' stroke-width='3' opacity='0.45'/%3E%3Ccircle cx='1050' cy='120' r='8' fill='%23c98700' opacity='0.7'/%3E%3Ccircle cx='1155' cy='266' r='8' fill='%23046657' opacity='0.7'/%3E%3Ccircle cx='1168' cy='462' r='8' fill='%237c1fd1' opacity='0.7'/%3E%3Ccircle cx='997' cy='373' r='8' fill='%232346b8' opacity='0.7'/%3E%3Ccircle cx='917' cy='257' r='8' fill='%23c14a20' opacity='0.7'/%3E%3Cpolygon points='260,700 340,660 380,730 340,800 260,800 220,730' fill='none' stroke='%23046657' stroke-width='2' opacity='0.14'/%3E%3C/svg%3E"),
+    radial-gradient(55% 55% at 90% 15%, rgba(4, 102, 87, 0.14), transparent 65%),
+    radial-gradient(45% 45% at 6% 92%, rgba(124, 31, 209, 0.10), transparent 60%),
+    linear-gradient(160deg, #e3f8f1 0%, #c3eee0 50%, #a7e4cf 100%);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: fixed;
+}
+
+/* Profile — ID badge card: one large badge outline, ties to "Connected via Spotify" */
+.pageProfile {
+  background-color: #fbf7f5;
+  background-image:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1400 900'%3E%3Crect x='840' y='120' width='500' height='320' rx='28' fill='none' stroke='%23a83d63' stroke-width='2.5' opacity='0.22'/%3E%3Crect x='870' y='150' width='440' height='260' rx='18' fill='none' stroke='%23a83d63' stroke-width='1.5' opacity='0.14'/%3E%3Ccircle cx='930' cy='210' r='34' fill='none' stroke='%23a83d63' stroke-width='2' opacity='0.20'/%3E%3Cline x1='985' y1='195' x2='1260' y2='195' stroke='%23a83d63' stroke-width='3' opacity='0.16'/%3E%3Cline x1='985' y1='222' x2='1220' y2='222' stroke='%23a83d63' stroke-width='2' opacity='0.12'/%3E%3Cline x1='870' y1='330' x2='1310' y2='330' stroke='%23a83d63' stroke-width='1.5' opacity='0.10'/%3E%3Crect x='120' y='560' width='320' height='210' rx='20' fill='none' stroke='%23a83d63' stroke-width='2' opacity='0.14'/%3E%3Ccircle cx='165' cy='605' r='22' fill='none' stroke='%23a83d63' stroke-width='1.5' opacity='0.14'/%3E%3C/svg%3E"),
+    radial-gradient(50% 45% at 78% 30%, rgba(168, 61, 99, 0.06), transparent 65%),
+    linear-gradient(160deg, #fdf9f9 0%, #f8eef1 50%, #f3e4e9 100%);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: fixed;
+}
+
+/* Playlists — vinyl record + scattered music notes (unmistakably music, not blobs) */
+.pagePlaylists {
+  background-color: #fdedd0;
+  background-image:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1400 900'%3E%3Ccircle cx='1120' cy='350' r='60' fill='none' stroke='%23553311' stroke-width='2' opacity='0.10'/%3E%3Ccircle cx='1120' cy='350' r='80' fill='none' stroke='%23553311' stroke-width='2' opacity='0.14'/%3E%3Ccircle cx='1120' cy='350' r='100' fill='none' stroke='%23553311' stroke-width='2' opacity='0.18'/%3E%3Ccircle cx='1120' cy='350' r='120' fill='none' stroke='%23553311' stroke-width='2' opacity='0.10'/%3E%3Ccircle cx='1120' cy='350' r='140' fill='none' stroke='%23553311' stroke-width='2' opacity='0.14'/%3E%3Ccircle cx='1120' cy='350' r='160' fill='none' stroke='%23553311' stroke-width='2' opacity='0.18'/%3E%3Ccircle cx='1120' cy='350' r='180' fill='none' stroke='%23553311' stroke-width='2' opacity='0.10'/%3E%3Ccircle cx='1120' cy='350' r='200' fill='none' stroke='%23553311' stroke-width='2' opacity='0.14'/%3E%3Ccircle cx='1120' cy='350' r='220' fill='none' stroke='%23553311' stroke-width='2' opacity='0.18'/%3E%3Ccircle cx='1120' cy='350' r='240' fill='none' stroke='%23553311' stroke-width='2' opacity='0.10'/%3E%3Ccircle cx='1120' cy='350' r='38' fill='%23c14a20' opacity='0.18'/%3E%3Ccircle cx='1120' cy='350' r='6' fill='%23553311' opacity='0.25'/%3E%3Cpath d='M150 764.0 v-88 l44 -12 v88' stroke='%23046657' stroke-width='4.0' fill='none' opacity='0.35'/%3E%3Ccircle cx='150' cy='764' r='11' fill='%23046657' opacity='0.35'/%3E%3Ccircle cx='194' cy='752' r='11' fill='%23046657' opacity='0.35'/%3E%3Cpath d='M280 671.2 v-70 l35 -10 v70' stroke='%23c98700' stroke-width='3.2' fill='none' opacity='0.35'/%3E%3Ccircle cx='280' cy='671' r='9' fill='%23c98700' opacity='0.35'/%3E%3Ccircle cx='315' cy='662' r='9' fill='%23c98700' opacity='0.35'/%3E%3Cpath d='M60 557.6 v-79 l40 -11 v79' stroke='%232346b8' stroke-width='3.6' fill='none' opacity='0.35'/%3E%3Ccircle cx='60' cy='558' r='10' fill='%232346b8' opacity='0.35'/%3E%3Ccircle cx='100' cy='547' r='10' fill='%232346b8' opacity='0.35'/%3E%3Cpath d='M350 824.8 v-62 l31 -8 v62' stroke='%237c1fd1' stroke-width='2.8' fill='none' opacity='0.35'/%3E%3Ccircle cx='350' cy='825' r='8' fill='%237c1fd1' opacity='0.35'/%3E%3Ccircle cx='381' cy='816' r='8' fill='%237c1fd1' opacity='0.35'/%3E%3C/svg%3E"),
+    radial-gradient(50% 50% at 82% 30%, rgba(85, 51, 17, 0.05), transparent 60%),
+    radial-gradient(45% 50% at 15% 80%, rgba(4, 102, 87, 0.08), transparent 60%),
+    linear-gradient(160deg, #fef4e2 0%, #fdead0 50%, #fbdfb8 100%);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: fixed;
+}
+
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 2rem;
+  border-bottom: 1px solid var(--border);
+  background: var(--surface);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.brand {
+  font-weight: 600;
+  font-size: 0.95rem;
+  letter-spacing: -0.01em;
+}
+
+.headerLeft, .headerRight {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.navBtn {
+  background: transparent;
+  border: 1px solid var(--border);
+  color: var(--muted);
+  padding: 0.4rem 0.9rem;
+  border-radius: 8px;
+  font-size: 0.85rem;
+  transition: border-color 0.2s, color 0.2s;
+}
+.navBtn:hover { border-color: var(--text); color: var(--text); }
+
+.username {
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+.logoutBtn {
+  background: transparent;
+  border: none;
+  color: var(--muted);
+  font-size: 0.85rem;
+  transition: color 0.2s;
+}
+.logoutBtn:hover { color: var(--text); }
+
+.main {
+  flex: 1;
+  display: grid;
+  grid-template-columns: 1fr 360px;
+  gap: 2rem;
+  padding: 2rem;
+  max-width: 1100px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.journalHeader { margin-bottom: 1rem; }
+
+.prompt {
+  font-size: 1.6rem;
+  font-weight: 700;
+  font-family: var(--font-display);
+  letter-spacing: -0.01em;
+  margin-bottom: 0.35rem;
+}
+
+.hint {
+  font-size: 0.82rem;
+  color: var(--muted);
+}
+
+.journal {
+  width: 100%;
+  min-height: 420px;
+  background: var(--surface);
+  border: 2.5px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.5rem;
+  color: var(--text);
+  font-family: var(--font-body);
+  font-size: 1.05rem;
+  line-height: 1.8;
+  resize: none;
+  outline: none;
+  box-shadow: 0 4px 0 rgba(0, 0, 0, 0.3);
+  transition: border-color 0.15s, box-shadow 0.15s, transform 0.15s;
+}
+.journal:focus {
+  border-color: var(--focused);
+  box-shadow: 0 4px 0 rgba(0, 0, 0, 0.3), 0 0 0 3px rgba(182, 87, 255, 0.2);
+}
+.journal::placeholder { color: var(--muted); opacity: 0.6; }
+
+.journalActions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 0.75rem;
+}
+
+.clearBtn {
+  background: var(--surface);
+  border: 2.5px solid var(--border);
+  color: var(--muted);
+  padding: 0.5rem 1.2rem;
+  border-radius: 14px;
+  font-weight: 700;
+  font-size: 0.83rem;
+  box-shadow: 0 3px 0 rgba(0, 0, 0, 0.3);
+  transition: transform 0.08s, box-shadow 0.08s, border-color 0.15s, color 0.15s;
+}
+.clearBtn:hover { border-color: var(--anxious); color: var(--anxious); }
+.clearBtn:active { transform: translateY(3px); box-shadow: 0 0 0 rgba(0, 0, 0, 0.3); }
+
+.wordCount {
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+
+/* Right panel */
+.right {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.moodLock {
+  background: var(--surface);
+  border: 2.5px solid var(--border);
+  border-radius: var(--radius);
+  padding: 0.875rem 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: 0 3px 0 rgba(0, 0, 0, 0.3);
+}
+
+.lockLabel {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 0.88rem;
+  cursor: pointer;
+}
+
+.lockCheck { cursor: pointer; accent-color: var(--focused); }
+
+.lockHint {
+  font-size: 0.75rem;
+  color: var(--muted);
+}
+
+/* Signal bars */
+.signals {
+  background: var(--surface);
+  border: 2.5px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1rem 1.25rem;
+  box-shadow: 0 3px 0 rgba(0, 0, 0, 0.3);
+}
+
+.signalsTitle {
+  font-size: 0.78rem;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  margin-bottom: 0.75rem;
+}
+
+.bar {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 0.6rem;
+  font-size: 0.82rem;
+  color: var(--muted);
+}
+
+.bar span:first-child { width: 60px; }
+.bar span:last-child  { width: 36px; text-align: right; color: var(--text); }
+
+.track {
+  flex: 1;
+  height: 4px;
+  background: var(--surface2);
+  border-radius: 2px;
+  overflow: hidden;
+}
+
+.fill {
+  height: 100%;
+  border-radius: 2px;
+  transition: width 0.6s ease;
+}
+
+@media (max-width: 768px) {
+  .main { grid-template-columns: 1fr; }
+  .header { padding: 1rem; }
+}

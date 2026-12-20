@@ -1,0 +1,143 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap');
+
+.page {
+  min-height: 100vh;
+  background: transparent; /* backdrop is painted by PageBackdrop */
+  padding: 64px 32px 100px;
+  font-family: 'Inter', sans-serif;
+  color: #17151f;
+}
+
+.heading {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 2.1rem;
+  font-weight: 700;
+  margin: 0;
+  color: #17151f;
+}
+
+.headingRule {
+  width: 40px;
+  height: 3px;
+  background: #5b2eff;
+  border-radius: 2px;
+  margin: 14px 0 40px;
+}
+
+.card {
+  background: #ffffff;
+  border: 1px solid rgba(23, 21, 31, 0.08);
+  border-radius: 16px;
+  padding: 34px 32px;
+  box-shadow: 0 1px 2px rgba(23, 21, 31, 0.04), 0 16px 32px -22px rgba(23, 21, 31, 0.18);
+}
+
+.profileRow {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 30px;
+  padding-bottom: 26px;
+  border-bottom: 1px solid rgba(23, 21, 31, 0.08);
+}
+
+.avatarImg,
+.avatarFallback {
+  width: 54px;
+  height: 54px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.avatarFallback {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #5b2eff;
+  color: #fff;
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.name {
+  margin: 0;
+  font-family: 'Space Grotesk', sans-serif;
+  font-weight: 700;
+  font-size: 1.05rem;
+  color: #17151f;
+}
+
+.spotifyTag {
+  display: block;
+  margin-top: 4px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #5b2eff;
+}
+
+.section {
+  margin-bottom: 30px;
+}
+
+.section:last-child {
+  margin-bottom: 0;
+}
+
+.sectionTitle {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 0.95rem;
+  font-weight: 600;
+  margin: 0 0 14px;
+  color: #17151f;
+}
+
+.langRow {
+  display: flex;
+  gap: 8px;
+}
+
+.langBtn {
+  font-family: 'Inter', sans-serif;
+  padding: 9px 22px;
+  border-radius: 8px;
+  border: 1px solid rgba(23, 21, 31, 0.14);
+  cursor: pointer;
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: #17151f;
+  background: #fff;
+  transition: border-color 0.15s ease, background 0.15s ease, color 0.15s ease;
+}
+
+.langBtn:hover {
+  border-color: #5b2eff;
+}
+
+.langBtnActive {
+  background: #5b2eff;
+  border-color: #5b2eff;
+  color: #fff;
+}
+
+.helperText {
+  margin: 10px 0 0;
+  font-size: 0.82rem;
+  color: #78748c;
+}
+
+.lockRow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  color: #17151f;
+}
+
+.checkbox {
+  width: 18px;
+  height: 18px;
+  accent-color: #5b2eff;
+  cursor: pointer;
+}

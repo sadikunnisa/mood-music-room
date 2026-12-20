@@ -1,0 +1,662 @@
+[
+  {
+    "_id": "1783499890531",
+    "userId": "1783499851213",
+    "mood": "calm",
+    "journalSnippet": "here is a soothing music to be winded-u",
+    "playlistId": "PLFgquLnL59akA_MFBrNRWdCHqsaWAUBpK",
+    "playlistName": "Telugu Soft Melodies",
+    "aiAnalysis": null,
+    "createdAt": "2026-07-08T08:38:10.531Z"
+  },
+  {
+    "_id": "1783499928269",
+    "userId": "1783499851213",
+    "mood": "calm",
+    "journalSnippet": "not bad ok with this situatio",
+    "playlistId": "PLFgquLnL59akA_MFBrNRWdCHqsaWAUBpK",
+    "playlistName": "Telugu Soft Melodies",
+    "aiAnalysis": null,
+    "createdAt": "2026-07-08T08:38:48.270Z"
+  },
+  {
+    "_id": "1783499979143",
+    "userId": "1783499851213",
+    "mood": "calm",
+    "journalSnippet": "feeling too bad right no",
+    "playlistId": "PLFgquLnL59akA_MFBrNRWdCHqsaWAUBpK",
+    "playlistName": "Telugu Soft Melodies",
+    "aiAnalysis": null,
+    "createdAt": "2026-07-08T08:39:39.143Z"
+  },
+  {
+    "_id": "1783500005738",
+    "userId": "1783499851213",
+    "mood": "energetic",
+    "journalSnippet": "emotions are moving like a",
+    "playlistId": "PLFgquLnL59akA_MFBrNRWdCHqsaWAUBpK",
+    "playlistName": "Telugu Soft Melodies",
+    "aiAnalysis": null,
+    "createdAt": "2026-07-08T08:40:05.738Z"
+  },
+  {
+    "_id": "1783500009559",
+    "userId": "1783499851213",
+    "mood": "calm",
+    "journalSnippet": "emotions are moving like a wate",
+    "playlistId": "PLbP_LXiXcRgvmCPBBSovhFlBMnVBHMcFO",
+    "playlistName": "Telugu Melody Songs",
+    "aiAnalysis": null,
+    "createdAt": "2026-07-08T08:40:09.559Z"
+  },
+  {
+    "_id": "1783500855756",
+    "userId": "1783499851213",
+    "mood": "sad",
+    "journalSnippet": "feeling not good at all",
+    "playlistId": "PLbP_LXiXcRguqVPYnFGUZ-sTEXVMlY4aR",
+    "playlistName": "Telugu Sad Songs",
+    "aiAnalysis": null,
+    "createdAt": "2026-07-08T08:54:15.756Z"
+  },
+  {
+    "_id": "1783500893755",
+    "userId": "1783499851213",
+    "mood": "happy",
+    "journalSnippet": "happy to be with my friend",
+    "playlistId": "PLFgquLnL59alCl_2TQvOiD5Vgm1hCaGSI",
+    "playlistName": "Tollywood Superhits",
+    "aiAnalysis": null,
+    "createdAt": "2026-07-08T08:54:53.755Z"
+  },
+  {
+    "_id": "1787587587312",
+    "userId": "1783499851213",
+    "mood": "sad",
+    "journalSnippet": "i am feeling not well at al",
+    "playlistId": "PLbP_LXiXcRguqVPYnFGUZ-sTEXVMlY4aR",
+    "playlistName": "Telugu Sad Songs",
+    "aiAnalysis": null,
+    "createdAt": "2026-08-24T16:06:27.312Z"
+  },
+  {
+    "_id": "1789185866347",
+    "userId": "1783499851213",
+    "mood": "happy",
+    "journalSnippet": "im not feeling good anymore",
+    "playlistId": "PLFgquLnL59alCl_2TQvOiD5Vgm1hCaGSI",
+    "playlistName": "Tollywood Superhits",
+    "aiAnalysis": null,
+    "createdAt": "2026-09-12T04:04:26.347Z"
+  },
+  {
+    "_id": "1789186920586",
+    "userId": "1783499851213",
+    "mood": "sad",
+    "journalSnippet": " i am not feeling good anymor",
+    "playlistId": "PLFgquLnL59akqPGABHcRWdCHqsaWAUBpK",
+    "playlistName": "Telugu Emotional Songs",
+    "aiAnalysis": null,
+    "createdAt": "2026-09-12T04:22:00.586Z"
+  },
+  {
+    "_id": "1789186928057",
+    "userId": "1783499851213",
+    "mood": "sad",
+    "journalSnippet": " i am not feeling good anymore",
+    "playlistId": "PLgxIBOFCKiGYsadBHcRWdCHqsaWAUBpKa",
+    "playlistName": "Hindi Sad Songs",
+    "aiAnalysis": null,
+    "createdAt": "2026-09-12T04:22:08.057Z"
+  },
+  {
+    "_id": "1789189001290",
+    "userId": "1783499851213",
+    "mood": "sad",
+    "journalSnippet": "I'm not feeling good anymor",
+    "playlistId": "PLFgquLnL59akqPGABHcRWdCHqsaWAUBpK",
+    "playlistName": "Telugu Emotional Songs",
+    "aiAnalysis": null,
+    "createdAt": "2026-09-12T04:56:41.290Z"
+  },
+  {
+    "_id": "1789189019657",
+    "userId": "1783499851213",
+    "mood": "sad",
+    "journalSnippet": "I'm not feeling good anymore",
+    "playlistId": "PLbP_LXiXcRguqVPYnFGUZ-sTEXVMlY4aR",
+    "playlistName": "Telugu Sad Songs",
+    "aiAnalysis": null,
+    "createdAt": "2026-09-12T04:56:59.657Z"
+  },
+  {
+    "_id": "1789189022330",
+    "userId": "1783499851213",
+    "mood": "sad",
+    "journalSnippet": "I'm not feeling good anymore",
+    "playlistId": "PLbP_LXiXcRguqVPYnFGUZ-sTEXVMlY4aR",
+    "playlistName": "Telugu Sad Songs",
+    "aiAnalysis": null,
+    "createdAt": "2026-09-12T04:57:02.330Z"
+  },
+  {
+    "_id": "1789191678884",
+    "userId": "1783499851213",
+    "mood": "sad",
+    "journalSnippet": "I'm not feeling good anymore",
+    "playlistId": "PLFgquLnL59akqPGABHcRWdCHqsaWAUBpK",
+    "playlistName": "Telugu Emotional Songs",
+    "aiAnalysis": null,
+    "createdAt": "2026-09-12T05:41:18.884Z"
+  },
+  {
+    "_id": "1789201792085",
+    "userId": "1783499851213",
+    "mood": "sad",
+    "journalSnippet": "I'm not feeling good anymor",
+    "playlistId": "PLFgquLnL59akqPGABHcRWdCHqsaWAUBpK",
+    "playlistName": "Telugu Emotional Songs",
+    "aiAnalysis": null,
+    "createdAt": "2026-09-12T08:29:52.085Z"
+  },
+  {
+    "_id": "1789210063502",
+    "userId": "1783499851213",
+    "mood": "sad",
+    "journalSnippet": "I'm not feeling good anymore",
+    "playlistId": "PLFgquLnL59akqPGABHcRWdCHqsaWAUBpK",
+    "playlistName": "Telugu Emotional Songs",
+    "aiAnalysis": null,
+    "createdAt": "2026-09-12T10:47:43.502Z"
+  },
+  {
+    "_id": "1789211744746",
+    "userId": "1783499851213",
+    "mood": "sad",
+    "journalSnippet": "I'm not feeling good anymor",
+    "playlistId": "PLbP_LXiXcRguqVPYnFGUZ-sTEXVMlY4aR",
+    "playlistName": "Telugu Sad Songs",
+    "aiAnalysis": null,
+    "createdAt": "2026-09-12T11:15:44.746Z"
+  },
+  {
+    "_id": "1789211934883",
+    "userId": "1783499851213",
+    "mood": "happy",
+    "journalSnippet": "I'm so happy right no",
+    "playlistId": "PLbP_LXiXcRgvydIh0lSPnREoTMWI3gYeF",
+    "playlistName": "Telugu Hit Songs 2024",
+    "aiAnalysis": null,
+    "createdAt": "2026-09-12T11:18:54.883Z"
+  },
+  {
+    "_id": "1789224036093",
+    "userId": "1783499851213",
+    "mood": "anxious",
+    "journalSnippet": "I'm quiet nervou",
+    "playlistId": "PLbP_LXiXcRgvmCPBBSovhFlBMnVBHMcFO",
+    "playlistName": "Telugu Peaceful Melodies",
+    "aiAnalysis": null,
+    "createdAt": "2026-09-12T14:40:36.093Z"
+  },
+  {
+    "_id": "1789280246062",
+    "userId": "1783499851213",
+    "mood": "sad",
+    "journalSnippet": "I'm quite disturbed",
+    "playlistId": "PLFgquLnL59akqPGABHcRWdCHqsaWAUBpK",
+    "playlistName": "Telugu Emotional Songs",
+    "aiAnalysis": null,
+    "createdAt": "2026-09-13T06:17:26.062Z"
+  },
+  {
+    "_id": "1789280260034",
+    "userId": "1783499851213",
+    "mood": "calm",
+    "journalSnippet": "I'm quite disturbed can't decide what to d",
+    "playlistId": "PLbP_LXiXcRgvmCPBBSovhFlBMnVBHMcFO",
+    "playlistName": "Telugu Melody Songs",
+    "aiAnalysis": null,
+    "createdAt": "2026-09-13T06:17:40.034Z"
+  },
+  {
+    "_id": "1789281548323",
+    "userId": "1783499851213",
+    "mood": "sad",
+    "journalSnippet": "I'm quite disturbed",
+    "playlistId": "PLbP_LXiXcRguqVPYnFGUZ-sTEXVMlY4aR",
+    "playlistName": "Telugu Sad Songs",
+    "aiAnalysis": null,
+    "createdAt": "2026-09-13T06:39:08.323Z"
+  },
+  {
+    "_id": "1789282047094",
+    "userId": "1783499851213",
+    "mood": "anxious",
+    "journalSnippet": "I'm feeling overwhelming",
+    "playlistId": "PLbP_LXiXcRgvmCPBBSovhFlBMnVBHMcFO",
+    "playlistName": "Telugu Peaceful Melodies",
+    "aiAnalysis": null,
+    "createdAt": "2026-09-13T06:47:27.094Z"
+  },
+  {
+    "_id": "1789299280140",
+    "userId": "1783499851213",
+    "mood": "anxious",
+    "journalSnippet": "I'm queit nervou",
+    "playlistId": "PLbP_LXiXcRgvmCPBBSovhFlBMnVBHMcFO",
+    "playlistName": "Telugu Peaceful Melodies",
+    "aiAnalysis": null,
+    "createdAt": "2026-09-13T11:34:40.140Z"
+  },
+  {
+    "_id": "1789299557092",
+    "userId": "1783499851213",
+    "mood": "sad",
+    "journalSnippet": "I'm feeling not good at all",
+    "playlistId": "PLFgquLnL59akqPGABHcRWdCHqsaWAUBpK",
+    "playlistName": "Telugu Emotional Songs",
+    "aiAnalysis": null,
+    "createdAt": "2026-09-13T11:39:17.092Z"
+  },
+  {
+    "_id": "1789299806570",
+    "userId": "1783499851213",
+    "mood": "sad",
+    "journalSnippet": "I'm feeling not happ",
+    "playlistId": "PLbP_LXiXcRguqVPYnFGUZ-sTEXVMlY4aR",
+    "playlistName": "Telugu Sad Songs",
+    "aiAnalysis": null,
+    "createdAt": "2026-09-13T11:43:26.570Z"
+  },
+  {
+    "_id": "1789300062100",
+    "userId": "1783499851213",
+    "mood": "sad",
+    "journalSnippet": "I'm feeling not happ",
+    "playlistId": "PLbP_LXiXcRguqVPYnFGUZ-sTEXVMlY4aR",
+    "playlistName": "Telugu Sad Songs",
+    "aiAnalysis": null,
+    "createdAt": "2026-09-13T11:47:42.100Z"
+  },
+  {
+    "_id": "1789360044728",
+    "userId": "1783499851213",
+    "mood": "anxious",
+    "journalSnippet": "I'm feeling quite nervous",
+    "playlistId": "PLbP_LXiXcRgvmCPBBSovhFlBMnVBHMcFO",
+    "playlistName": "Telugu Peaceful Melodies",
+    "aiAnalysis": null,
+    "createdAt": "2026-09-14T04:27:24.728Z"
+  },
+  {
+    "_id": "1797590696269",
+    "userId": "1783499851213",
+    "mood": "anxious",
+    "journalSnippet": "i'm feeling very nervous",
+    "playlistId": "PLbP_LXiXcRgvmCPBBSovhFlBMnVBHMcFO",
+    "playlistName": "Telugu Peaceful Melodies",
+    "aiAnalysis": null,
+    "createdAt": "2026-12-18T10:44:56.269Z"
+  },
+  {
+    "_id": "1797591453532",
+    "userId": "1783499851213",
+    "mood": "sad",
+    "journalSnippet": "Im not feeling well at all",
+    "playlistId": "PLFgquLnL59akqPGABHcRWdCHqsaWAUBpK",
+    "playlistName": "Telugu Emotional Songs",
+    "aiAnalysis": null,
+    "createdAt": "2026-12-18T10:57:33.532Z"
+  },
+  {
+    "_id": "1797608144396",
+    "userId": "1783499851213",
+    "mood": "anxious",
+    "journalSnippet": "i have messed up everything don't know what to do now\n",
+    "playlistId": "PLbP_LXiXcRgvmCPBBSovhFlBMnVBHMcFO",
+    "playlistName": "Telugu Peaceful Melodies",
+    "aiAnalysis": null,
+    "createdAt": "2026-12-18T15:35:44.396Z"
+  },
+  {
+    "_id": "1797608863065",
+    "userId": "1783499851213",
+    "mood": "calm",
+    "journalSnippet": "i have messed up everything,",
+    "playlistId": "PLFgquLnL59akA_MFBrNRWdCHqsaWAUBpK",
+    "playlistName": "Telugu Soft Melodies",
+    "aiAnalysis": null,
+    "createdAt": "2026-12-18T15:47:43.065Z"
+  },
+  {
+    "_id": "1797608919436",
+    "userId": "1783499851213",
+    "mood": "calm",
+    "journalSnippet": "i have messed up everything dont know to recover all the things\n",
+    "playlistId": "PLFgquLnL59akA_MFBrNRWdCHqsaWAUBpK",
+    "playlistName": "Telugu Soft Melodies",
+    "aiAnalysis": null,
+    "createdAt": "2026-12-18T15:48:39.436Z"
+  },
+  {
+    "_id": "1797608952922",
+    "userId": "1783499851213",
+    "mood": "anxious",
+    "journalSnippet": "i have messed up everything dont know what to do right now\n\n",
+    "playlistId": "PLbP_LXiXcRgvmCPBBSovhFlBMnVBHMcFO",
+    "playlistName": "Telugu Peaceful Melodies",
+    "aiAnalysis": null,
+    "createdAt": "2026-12-18T15:49:12.922Z"
+  },
+  {
+    "_id": "1797609711744",
+    "userId": "1783499851213",
+    "mood": "calm",
+    "journalSnippet": "\n\nand it is your last decemb",
+    "playlistId": "PLbP_LXiXcRgvmCPBBSovhFlBMnVBHMcFO",
+    "playlistName": "Telugu Melody Songs",
+    "aiAnalysis": null,
+    "createdAt": "2026-12-18T16:01:51.744Z"
+  },
+  {
+    "_id": "1797659206789",
+    "userId": "1783499851213",
+    "mood": "calm",
+    "journalSnippet": "i think i",
+    "playlistId": "PLFgquLnL59akA_MFBrNRWdCHqsaWAUBpK",
+    "playlistName": "Telugu Soft Melodies",
+    "aiAnalysis": null,
+    "createdAt": "2026-12-19T05:46:46.789Z"
+  },
+  {
+    "_id": "1797659247425",
+    "userId": "1783499851213",
+    "mood": "calm",
+    "journalSnippet": "they are annoying me",
+    "playlistId": "PLFgquLnL59akA_MFBrNRWdCHqsaWAUBpK",
+    "playlistName": "Telugu Soft Melodies",
+    "aiAnalysis": null,
+    "createdAt": "2026-12-19T05:47:27.425Z"
+  },
+  {
+    "_id": "1797659260698",
+    "userId": "1783499851213",
+    "mood": "calm",
+    "journalSnippet": "they are annoying me\n",
+    "playlistId": "PLFgquLnL59akA_MFBrNRWdCHqsaWAUBpK",
+    "playlistName": "Telugu Soft Melodies",
+    "aiAnalysis": null,
+    "createdAt": "2026-12-19T05:47:40.698Z"
+  },
+  {
+    "_id": "1797659265437",
+    "userId": "1783499851213",
+    "mood": "calm",
+    "journalSnippet": "they are annoying me\n",
+    "playlistId": "PLFgquLnL59akA_MFBrNRWdCHqsaWAUBpK",
+    "playlistName": "Telugu Soft Melodies",
+    "aiAnalysis": null,
+    "createdAt": "2026-12-19T05:47:45.437Z"
+  },
+  {
+    "_id": "1797659703021",
+    "userId": "1783499851213",
+    "mood": "anxious",
+    "journalSnippet": "they are annoying me\n",
+    "playlistId": "PLbP_LXiXcRgvmCPBBSovhFlBMnVBHMcFO",
+    "playlistName": "Telugu Peaceful Melodies",
+    "aiAnalysis": null,
+    "createdAt": "2026-12-19T05:55:03.022Z"
+  },
+  {
+    "_id": "1797659709506",
+    "userId": "1783499851213",
+    "mood": "anxious",
+    "journalSnippet": "they are annoying me\n",
+    "playlistId": "PLbP_LXiXcRgvmCPBBSovhFlBMnVBHMcFO",
+    "playlistName": "Telugu Peaceful Melodies",
+    "aiAnalysis": null,
+    "createdAt": "2026-12-19T05:55:09.506Z"
+  },
+  {
+    "_id": "1797659954315",
+    "userId": "1783499851213",
+    "mood": "anxious",
+    "journalSnippet": "they are annoying me",
+    "playlistId": "PLbP_LXiXcRgvmCPBBSovhFlBMnVBHMcFO",
+    "playlistName": "Telugu Peaceful Melodies",
+    "aiAnalysis": null,
+    "createdAt": "2026-12-19T05:59:14.315Z"
+  },
+  {
+    "_id": "1797659959153",
+    "userId": "1783499851213",
+    "mood": "anxious",
+    "journalSnippet": "they are annoying me",
+    "playlistId": "PLbP_LXiXcRgvmCPBBSovhFlBMnVBHMcFO",
+    "playlistName": "Telugu Peaceful Melodies",
+    "aiAnalysis": null,
+    "createdAt": "2026-12-19T05:59:19.153Z"
+  },
+  {
+    "_id": "1797659963993",
+    "userId": "1783499851213",
+    "mood": "anxious",
+    "journalSnippet": "they are annoying me",
+    "playlistId": "PLgxIBOFCKiGbhJcEt7mZRBBnMxIpgHZaO",
+    "playlistName": "Hindi Peaceful Songs",
+    "aiAnalysis": null,
+    "createdAt": "2026-12-19T05:59:23.993Z"
+  },
+  {
+    "_id": "1797659970079",
+    "userId": "1783499851213",
+    "mood": "anxious",
+    "journalSnippet": "they are annoying me",
+    "playlistId": "PLbP_LXiXcRgvmCPBBSovhFlBMnVBHMcFO",
+    "playlistName": "Telugu Peaceful Melodies",
+    "aiAnalysis": null,
+    "createdAt": "2026-12-19T05:59:30.079Z"
+  },
+  {
+    "_id": "1797659976144",
+    "userId": "1783499851213",
+    "mood": "anxious",
+    "journalSnippet": "they are annoying me",
+    "playlistId": "PLbP_LXiXcRgvmCPBBSovhFlBMnVBHMcFO",
+    "playlistName": "Telugu Peaceful Melodies",
+    "aiAnalysis": null,
+    "createdAt": "2026-12-19T05:59:36.144Z"
+  },
+  {
+    "_id": "1797659980074",
+    "userId": "1783499851213",
+    "mood": "anxious",
+    "journalSnippet": "they are annoying me",
+    "playlistId": "PLgxIBOFCKiGbhJcEt7mZRBBnMxIpgHZaO",
+    "playlistName": "Hindi Peaceful Songs",
+    "aiAnalysis": null,
+    "createdAt": "2026-12-19T05:59:40.074Z"
+  },
+  {
+    "_id": "1797659984152",
+    "userId": "1783499851213",
+    "mood": "anxious",
+    "journalSnippet": "they are annoying me",
+    "playlistId": "PLbP_LXiXcRgvmCPBBSovhFlBMnVBHMcFO",
+    "playlistName": "Telugu Peaceful Melodies",
+    "aiAnalysis": null,
+    "createdAt": "2026-12-19T05:59:44.152Z"
+  },
+  {
+    "_id": "1797660256266",
+    "userId": "1783499851213",
+    "mood": "calm",
+    "journalSnippet": "its my starting for my 20's\n",
+    "playlistId": "PLFgquLnL59akA_MFBrNRWdCHqsaWAUBpK",
+    "playlistName": "Telugu Soft Melodies",
+    "aiAnalysis": null,
+    "createdAt": "2026-12-19T06:04:16.266Z"
+  },
+  {
+    "_id": "1797660260680",
+    "userId": "1783499851213",
+    "mood": "calm",
+    "journalSnippet": "its my starting for my 20's\n",
+    "playlistId": "PLbP_LXiXcRgvmCPBBSovhFlBMnVBHMcFO",
+    "playlistName": "Telugu Melody Songs",
+    "aiAnalysis": null,
+    "createdAt": "2026-12-19T06:04:20.680Z"
+  },
+  {
+    "_id": "1797660791722",
+    "userId": "1783499851213",
+    "mood": "calm",
+    "journalSnippet": "im getting out od my ",
+    "playlistId": "PLFgquLnL59akA_MFBrNRWdCHqsaWAUBpK",
+    "playlistName": "Telugu Soft Melodies",
+    "aiAnalysis": null,
+    "createdAt": "2026-12-19T06:13:11.722Z"
+  },
+  {
+    "_id": "1797660801959",
+    "userId": "1783499851213",
+    "mood": "calm",
+    "journalSnippet": "im getting out od my 20's\n",
+    "playlistId": "english-calm",
+    "playlistName": "Calm English Songs",
+    "aiAnalysis": null,
+    "createdAt": "2026-12-19T06:13:21.959Z"
+  },
+  {
+    "_id": "1797660804839",
+    "userId": "1783499851213",
+    "mood": "calm",
+    "journalSnippet": "im getting out od my 20's\n",
+    "playlistId": "PLFgquLnL59akA_MFBrNRWdCHqsaWAUBpK",
+    "playlistName": "Telugu Soft Melodies",
+    "aiAnalysis": null,
+    "createdAt": "2026-12-19T06:13:24.839Z"
+  },
+  {
+    "_id": "1797660808629",
+    "userId": "1783499851213",
+    "mood": "calm",
+    "journalSnippet": "im getting out od my 20's\n",
+    "playlistId": "PLgxIBOFCKiGbhJcEt7mZRBBnMxIpgHZaO",
+    "playlistName": "Hindi Chill Songs",
+    "aiAnalysis": null,
+    "createdAt": "2026-12-19T06:13:28.629Z"
+  },
+  {
+    "_id": "1797681118059",
+    "userId": "1783499851213",
+    "mood": "calm",
+    "journalSnippet": "everything is going wrong with me , do",
+    "playlistId": "PLbP_LXiXcRgvmCPBBSovhFlBMnVBHMcFO",
+    "playlistName": "Telugu Melody Songs",
+    "aiAnalysis": null,
+    "createdAt": "2026-12-19T11:51:58.059Z"
+  },
+  {
+    "_id": "1797681132727",
+    "userId": "1783499851213",
+    "mood": "anxious",
+    "journalSnippet": "everything is going wrong with me , don't know why",
+    "playlistId": "PLgxIBOFCKiGbhJcEt7mZRBBnMxIpgHZaO",
+    "playlistName": "Hindi Peaceful Songs",
+    "aiAnalysis": null,
+    "createdAt": "2026-12-19T11:52:12.727Z"
+  },
+  {
+    "_id": "1797681135424",
+    "userId": "1783499851213",
+    "mood": "anxious",
+    "journalSnippet": "everything is going wrong with me , don't know why",
+    "playlistId": "PLgxIBOFCKiGbhJcEt7mZRBBnMxIpgHZaO",
+    "playlistName": "Hindi Peaceful Songs",
+    "aiAnalysis": null,
+    "createdAt": "2026-12-19T11:52:15.424Z"
+  },
+  {
+    "_id": "1797681138155",
+    "userId": "1783499851213",
+    "mood": "anxious",
+    "journalSnippet": "everything is going wrong with me , don't know why",
+    "playlistId": "english-anxious",
+    "playlistName": "Anxious English Songs",
+    "aiAnalysis": null,
+    "createdAt": "2026-12-19T11:52:18.155Z"
+  },
+  {
+    "_id": "1797681140684",
+    "userId": "1783499851213",
+    "mood": "anxious",
+    "journalSnippet": "everything is going wrong with me , don't know why",
+    "playlistId": "english-anxious",
+    "playlistName": "Anxious English Songs",
+    "aiAnalysis": null,
+    "createdAt": "2026-12-19T11:52:20.684Z"
+  },
+  {
+    "_id": "1797681142721",
+    "userId": "1783499851213",
+    "mood": "anxious",
+    "journalSnippet": "everything is going wrong with me , don't know why",
+    "playlistId": "PLbP_LXiXcRgvmCPBBSovhFlBMnVBHMcFO",
+    "playlistName": "Telugu Peaceful Melodies",
+    "aiAnalysis": null,
+    "createdAt": "2026-12-19T11:52:22.721Z"
+  },
+  {
+    "_id": "1797681146421",
+    "userId": "1783499851213",
+    "mood": "anxious",
+    "journalSnippet": "everything is going wrong with me , don't know why",
+    "playlistId": "PLgxIBOFCKiGbhJcEt7mZRBBnMxIpgHZaO",
+    "playlistName": "Hindi Peaceful Songs",
+    "aiAnalysis": null,
+    "createdAt": "2026-12-19T11:52:26.421Z"
+  },
+  {
+    "_id": "1797681635610",
+    "userId": "1783499851213",
+    "mood": "calm",
+    "journalSnippet": "i have cravings to eat chicken or any non-veg ",
+    "playlistId": "PLFgquLnL59akA_MFBrNRWdCHqsaWAUBpK",
+    "playlistName": "Telugu Soft Melodies",
+    "aiAnalysis": null,
+    "createdAt": "2026-12-19T12:00:35.610Z"
+  },
+  {
+    "_id": "26d81e65-813a-4b77-a005-afd9ef94d561",
+    "userId": "1797681921658",
+    "mood": "calm",
+    "journalSnippet": "రుద్రం అవార్డ్స్ మేటర్",
+    "playlistId": "PLbP_LXiXcRgvmCPBBSovhFlBMnVBHMcFO",
+    "playlistName": "Telugu Melody Songs",
+    "aiAnalysis": null,
+    "createdAt": "2026-12-20T16:02:30.981Z"
+  },
+  {
+    "_id": "43893785-be1d-46c5-9770-8faf32bb6bd2",
+    "userId": "1797681921658",
+    "mood": "calm",
+    "journalSnippet": "ఓన్లీ ద రిథమ్ ఆఫ్ యువర్ వర్డ్స్ మేటర్",
+    "playlistId": "PLbP_LXiXcRgvmCPBBSovhFlBMnVBHMcFO",
+    "playlistName": "Telugu Melody Songs",
+    "aiAnalysis": null,
+    "createdAt": "2026-12-20T16:09:18.407Z"
+  },
+  {
+    "_id": "efd40885-cda4-47e8-8ac0-b7e629e0abc7",
+    "userId": "1797681921658",
+    "mood": "calm",
+    "journalSnippet": "Only the rhythm of your words matters",
+    "playlistId": "PLFgquLnL59akA_MFBrNRWdCHqsaWAUBpK",
+    "playlistName": "Telugu Soft Melodies",
+    "aiAnalysis": null,
+    "createdAt": "2026-12-20T16:09:39.794Z"
+  }
+]

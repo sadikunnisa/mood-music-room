@@ -1,0 +1,312 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap');
+
+.page {
+  min-height: 100vh;
+  background: transparent; /* backdrop is painted by PageBackdrop */
+  padding: 64px 32px 100px;
+  font-family: 'Inter', sans-serif;
+  color: #17151f;
+}
+
+.main {
+  max-width: 640px;
+  margin: 0 auto;
+}
+
+/* ---------- Empty state ---------- */
+
+.emptyWrap {
+  text-align: center;
+  padding: 100px 24px;
+  background: #ffffff;
+  border: 1px solid rgba(23, 21, 31, 0.08);
+  border-radius: 16px;
+  box-shadow: 0 1px 2px rgba(23, 21, 31, 0.04), 0 16px 32px -22px rgba(23, 21, 31, 0.18);
+}
+
+.emptyEmoji {
+  font-size: 2.4rem;
+  margin: 0 0 14px;
+}
+
+.emptyTitle {
+  margin: 0;
+  font-family: 'Space Grotesk', sans-serif;
+  font-weight: 700;
+  font-size: 1.15rem;
+  color: #17151f;
+}
+
+.emptySub {
+  margin: 8px 0 0;
+  font-size: 0.9rem;
+  color: #78748c;
+}
+
+.emptyCta {
+  margin-top: 28px;
+  padding: 12px 28px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-family: 'Space Grotesk', sans-serif;
+  font-weight: 700;
+  font-size: 0.95rem;
+  color: #fff;
+  background: #5b2eff;
+  transition: opacity 0.15s ease;
+}
+
+.emptyCta:hover {
+  opacity: 0.88;
+}
+
+/* ---------- Quote box ---------- */
+
+.quoteBox {
+  margin-bottom: 18px;
+  padding: 14px 18px;
+  border-radius: 0 10px 10px 0;
+  background: #fff;
+  border: 1px solid rgba(23, 21, 31, 0.08);
+  border-left: 3px solid #5b2eff;
+  color: #55516b;
+  font-size: 0.85rem;
+  font-style: italic;
+}
+
+/* ---------- Mood lock ---------- */
+
+.moodLock {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin: 14px 0;
+}
+
+.lockLabel {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: #17151f;
+  cursor: pointer;
+}
+
+.lockCheck {
+  width: 18px;
+  height: 18px;
+  accent-color: #5b2eff;
+  cursor: pointer;
+}
+
+.lockHint {
+  font-size: 0.75rem;
+  color: #78748c;
+}
+
+/* ---------- Language pills ---------- */
+
+.langRow {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.langBtn {
+  font-family: 'Inter', sans-serif;
+  padding: 8px 20px;
+  border-radius: 8px;
+  border: 1px solid rgba(23, 21, 31, 0.14);
+  cursor: pointer;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #17151f;
+  background: #fff;
+  transition: border-color 0.15s ease, background 0.15s ease, color 0.15s ease;
+}
+
+.langBtn:hover {
+  border-color: #5b2eff;
+}
+
+.langBtnActive {
+  background: #5b2eff;
+  border-color: #5b2eff;
+  color: #fff;
+}
+
+/* ---------- Mood-shift / uplift ---------- */
+
+.upliftBtn {
+  margin-top: 14px;
+  width: 100%;
+  padding: 14px 16px;
+  border-radius: 10px;
+  border: 1px solid rgba(23, 21, 31, 0.08);
+  background: #fff;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-align: left;
+}
+
+.upliftMoodRow {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 1.15rem;
+}
+
+.upliftArrowSep {
+  color: #78748c;
+  font-size: 0.75rem;
+}
+
+.upliftText {
+  margin: 0;
+  color: #17151f;
+  font-size: 0.85rem;
+  font-weight: 700;
+  font-family: 'Space Grotesk', sans-serif;
+}
+
+.upliftSub {
+  margin: 0;
+  color: #78748c;
+  font-size: 0.74rem;
+}
+
+.upliftChevron {
+  font-size: 1.4rem;
+  display: inline-block;
+}
+
+.upliftPanel {
+  margin-top: 16px;
+  border: 1px solid rgba(23, 21, 31, 0.08);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.upliftPanelHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 16px;
+  background: #fafafa;
+  border-bottom: 1px solid rgba(23, 21, 31, 0.08);
+}
+
+.upliftPanelHeaderText {
+  font-size: 0.8rem;
+  color: #17151f;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 500;
+}
+
+.dismissBtn {
+  background: transparent;
+  border: 1px solid rgba(23, 21, 31, 0.14);
+  color: #78748c;
+  cursor: pointer;
+  font-size: 0.72rem;
+  border-radius: 999px;
+  padding: 5px 12px;
+  font-weight: 600;
+}
+
+.upliftPanelBody {
+  padding: 3px;
+}
+
+/* ---------- AI insight ---------- */
+
+.aiBox {
+  margin-top: 20px;
+  padding: 16px 18px;
+  background: #fff;
+  border: 1px solid rgba(23, 21, 31, 0.08);
+  border-left: 3px solid #5b2eff;
+  border-radius: 0 12px 12px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.aiLabel {
+  font-family: 'Space Grotesk', sans-serif;
+  color: #5b2eff;
+  font-weight: 700;
+  font-size: 0.82rem;
+  margin: 0;
+}
+
+.aiText {
+  color: #17151f;
+  font-size: 0.88rem;
+  margin: 0;
+}
+
+.aiIndirect {
+  color: #78748c;
+  font-size: 0.8rem;
+  font-style: italic;
+  margin: 0;
+}
+
+.aiSuggestion {
+  color: #17151f;
+  font-size: 0.8rem;
+  margin: 0;
+}
+
+/* ---------- Detection signals ---------- */
+
+.signals {
+  margin-top: 20px;
+  padding: 20px;
+  background: #fff;
+  border: 1px solid rgba(23, 21, 31, 0.08);
+  border-radius: 12px;
+}
+
+.signalsTitle {
+  font-family: 'Space Grotesk', sans-serif;
+  font-weight: 700;
+  font-size: 0.88rem;
+  color: #17151f;
+  margin: 0 0 12px;
+}
+
+.bar {
+  display: grid;
+  grid-template-columns: 64px 1fr 40px;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.78rem;
+  color: #78748c;
+  margin-bottom: 10px;
+}
+
+.bar:last-child {
+  margin-bottom: 0;
+}
+
+.track {
+  height: 8px;
+  border-radius: 999px;
+  background: rgba(23, 21, 31, 0.08);
+  overflow: hidden;
+}
+
+.fill {
+  height: 100%;
+  border-radius: 999px;
+  transition: width 0.3s ease;
+}

@@ -1,0 +1,49 @@
+@import url('https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Nunito:wght@400;600;700;800&display=swap');
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --bg: #f7f5fb;
+  --surface: #ffffff;
+  --surface2: #f0ecf9;
+  --border: rgba(30,20,60,0.10);
+  --text: #211d2e;
+  --muted: #6b6779;
+  --radius: 20px;
+
+  /* Bold, flat, saturated — Duolingo-style punchy color rather than muted tones */
+  --happy:   #e8a600;
+  --calm:    #0fa591;
+  --anxious: #e85a2c;
+  --sad:     #3562e0;
+  --focused: #9333e6;
+
+  --font-display: 'Baloo 2', 'Nunito', sans-serif;
+  --font-body: 'Nunito', sans-serif;
+}
+
+body {
+  font-family: var(--font-body);
+  background: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+  line-height: 1.6;
+}
+
+h1, h2, h3 { font-family: var(--font-display); }
+
+button {
+  cursor: pointer;
+  font-family: inherit;
+}
+
+a { color: inherit; text-decoration: none; }
+
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--border); border-radius: 3px; }
+
+@keyframes gentleBounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
+}

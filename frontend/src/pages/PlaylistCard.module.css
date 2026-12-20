@@ -1,0 +1,73 @@
+/* ── Add/replace these classes in your PlaylistCard.module.css ── */
+
+.tracksHeading {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--text-muted, #888);
+  margin: 0 0 8px 0;
+}
+
+.trackRow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  padding: 8px 10px;
+  border-radius: 8px;
+  margin-bottom: 6px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 0.5px solid rgba(255, 255, 255, 0.08);
+  cursor: pointer;
+  transition: background 0.15s;
+  text-decoration: none;
+  color: inherit;
+}
+
+.trackRow:hover {
+  background: rgba(255, 255, 255, 0.09);
+}
+
+.trackNum {
+  font-size: 12px;
+  color: #888;
+  min-width: 18px;
+  text-align: center;
+  flex-shrink: 0;
+}
+
+.trackInfo {
+  flex: 1;
+  min-width: 0;
+}
+
+.trackName {
+  font-size: 13px;
+  font-weight: 500;
+  margin: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  color: inherit;
+}
+
+.trackArtist {
+  font-size: 12px;
+  color: #888;
+  margin: 0;
+}
+
+.trackPlay {
+  font-size: 11px;
+  color: #1DB954;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.trackDur {
+  font-size: 12px;
+  color: #888;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
